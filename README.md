@@ -1,7 +1,7 @@
 <div align="center">
 
 # SEBASTIAN JOSE CARDONA RAMIREZ
-### Ingeniero y Desarrollador Backend
+### Full Stack & Backend Developer
 
 Santa Marta, Colombia · Remoto & Relocalización  
 [Portafolio](https://sebastiancardona.onrender.com) &nbsp;|&nbsp; [LinkedIn](https://linkedin.com/in/sebastiansaintt) &nbsp;|&nbsp; [GitHub](https://github.com/sebastiansaintt) &nbsp;|&nbsp; [Email](mailto:scarrdona@gmail.com)
@@ -19,9 +19,6 @@ Santa Marta, Colombia · Remoto & Relocalización
       </p>
       <p>
         Experiencia comprobada desarrollando plataformas multi-tenant con IA e integración de canales comerciales, PWA con funciones offline para operación en campo y pipelines de telemetría IoT en tiempo real, que incluyen construcción de APIs seguras, diseño de bases de datos con ORM y despliegues automatizados mediante Docker.
-      </p>
-      <p>
-        <b>Posición actual:</b> Auxiliar de Investigación, Desarrollo Móvil (React Native) — Universidad Antonio Nariño.
       </p>
       <p>
         <b>Disponibilidad:</b> Contratación remota y presencial en Colombia, e internacional remoto.
