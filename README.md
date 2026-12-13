@@ -1,7 +1,15 @@
-# Sebastián Cardona
-**Full Stack Developer | AI Automation** · Santa Marta, Colombia · Remoto
-
-Diseño y construyo sistemas completos: requerimientos → reglas de negocio → arquitectura → API segura → despliegue con Docker. Especializado en agentes de IA con control determinista.
+<table>
+  <tr>
+    <td width="76%" valign="top">
+      <h1>Sebastián Cardona</h1>
+      <p><b>Full Stack Developer | AI Automation</b> · Santa Marta, Colombia · Remoto</p>
+      <p>Diseño y construyo sistemas completos: requerimientos → reglas de negocio → arquitectura → API segura → despliegue con Docker. Especializado en agentes de IA con control determinista.</p>
+    </td>
+    <td width="24%" align="center" valign="middle">
+      <img src="IMG_4596.jpeg" alt="Sebastián Cardona" width="150" />
+    </td>
+  </tr>
+</table>
 
 ## Proyectos destacados
 - **[Maestro](https://github.com/sebastiansaintt/maestro)**: asistente de IA multi-tenant para ventas por WhatsApp, con guardrails que evitan alucinaciones de precios y pagos. `Python` `FastAPI` `Gemini` `Docker`
